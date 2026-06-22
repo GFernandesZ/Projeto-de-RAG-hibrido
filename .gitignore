@@ -1,0 +1,4 @@
+.env
+.lancedb_local/
+__pycache__/
+*.pyc
