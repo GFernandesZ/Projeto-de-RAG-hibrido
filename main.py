@@ -9,7 +9,7 @@ from agno.models.openrouter import OpenRouter
 # A chave NUNCA deve ficar escrita no código. Defina no terminal antes de rodar:
 #   export OPENROUTER_API_KEY="sua-chave-aqui"   (Linux/Mac)
 #   setx OPENROUTER_API_KEY "sua-chave-aqui"     (Windows)
-API_KEY = os.getenv("OPENROUTER_API_KEY") or os.getenv("API_KEY")
+API_KEY = "COLA A CHAVE AQUI <-------------------------------------------------------------------------------------"
 MODEL_ID = "google/gemini-2.5-flash"
 
 # --- Conexão com o vector store já existente (gerado pelo grupo) ---
@@ -48,7 +48,6 @@ agent = Agent(
     tools=[buscar_contexto],
     instructions=[
         "Responda sempre em português.",
-        "Seja sucinto e direto ao ponto.",
         "Sempre use a ferramenta buscar_contexto para encontrar trechos relevantes antes de responder.",
         "Cite a fonte e a pagina de onde tirou a informacao.",
         "Se nao encontrar nada relevante nos trechos, diga isso claramente, nao invente.",
